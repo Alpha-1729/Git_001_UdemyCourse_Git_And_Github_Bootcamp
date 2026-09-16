@@ -1,5 +1,5 @@
 #!/bin/bash
-# Creating Github Pages
+# Github Pages Demo
 
 :"
 >>>> Crate gtihub pages.
