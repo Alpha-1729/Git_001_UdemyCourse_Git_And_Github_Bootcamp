@@ -1,9 +1,0 @@
-#!/bin/bash
-# Interactive Rebase
-
-:"
->>>>
->>>>
->>>>
->>>>
-"
