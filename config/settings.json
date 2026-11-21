@@ -1,0 +1,15 @@
+{
+    "section": {
+        "prefix": "",
+        "number": 21,
+        "latest": "020-Writing_Custom_Git_Aliases"
+    },
+    "template": {
+        "prefix": "",
+        "number": 6,
+        "section": "020-Writing_Custom_Git_Aliases",
+        "latest": "005-Exploring_Existing_Useful_Alias_Online",
+        "pre-run-command": ""
+    },
+    "run-command": ""
+}
